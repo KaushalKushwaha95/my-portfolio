@@ -3,7 +3,7 @@ export const profile = {
   role: 'Full Stack Developer',
   location: 'Lucknow, Uttar Pradesh',
   email: 'kushwahakaushal173@gmail.com',
-  github: 'https://github.com/Kaushal-Kushawha', // Replace with your GitHub profile URL
+  github: 'https://github.com/KaushalKushwaha95', // Replace with your GitHub profile URL
   resumePath: '../../Kaushal_s_Resume.pdf', // Place resume.pdf inside the public/ folder
   status: 'Available for full-time roles and freelance projects',
 };
@@ -71,7 +71,7 @@ export const skillGroups = [
   {
     title: 'Frontend Development',
     category: 'frontend',
-    skills: ['HTML5','CSS3','JavaScript','React.js','Tailwind CSS'],
+    skills: ['HTML5','CSS3','JavaScript','React.js','Next.js','Tailwind CSS'],
   },
   {
     title: 'Backend Development',
